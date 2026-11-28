@@ -4,14 +4,8 @@ title: Pressure drop in packed bed reactors (Ergun, α)
 topic: isothermal-design
 exam_weight: low
 exam_weight_note: "numerical on 2 of 8 exams (H2020 P1b, H2025 P3); conceptual in H2024 2(i) and MC H2025 Q10"
-builds_on:
-  [
-    01-mole-balances-ideal-reactors,
-    06-gas-phase-volume-change-equilibrium,
-    07-isothermal-design-algorithm,
-  ]
-used_in:
-  [28-mass-transfer-packed-bed, 29-internal-diffusion-thiele-effectiveness]
+builds_on: [01-mole-balances-ideal-reactors, 06-gas-phase-volume-change-equilibrium, 07-isothermal-design-algorithm, 02-design-equations-conversion]
+used_in: [28-mass-transfer-packed-bed, 29-internal-diffusion-thiele-effectiveness]
 sources:
   [
     "Lecture 6.pdf",

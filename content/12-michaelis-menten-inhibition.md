@@ -5,7 +5,7 @@ topic: mechanisms-bio
 exam_weight: low
 exam_weight_note: "0 of 8 exams; only Exercise 5 P2 and lecture quizzes"
 builds_on: [11-pssh-radical-mechanisms, 10-lab-reactors-data-analysis]
-used_in: [19-catalysis-basics-adsorption]
+used_in: [15-catalysis-basics-adsorption]
 sources: ["Lecture 8.pdf", "Lecture 9.pdf", "TKP4110 Exercise 5 2026.pdf"]
 ---
 
